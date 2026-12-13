@@ -6,10 +6,10 @@ import { DESCRIPTION, NAME, WEBSITE } from "@/lib/constants";
 
 const myFont = localFont({
   src: './fonts/Noto-Regular.ttf',
-  display: 'swap', 
+  display: 'swap',
 });
 
-const TITLE = `${NAME} | Accounting, Airtable & Small Business Consultant`;
+const TITLE = `${NAME} | Accounting, Bookkeeping & Small Business Consultant`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(WEBSITE),

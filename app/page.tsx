@@ -34,7 +34,7 @@ const jsonLd = {
         name: 'Detroit Neighborhood Entrepreneurs Project',
         url: DNEP,
       },
-      knowsAbout: ['Accounting', 'Bookkeeping', 'Airtable', 'Small business consulting', 'Data automation'],
+      knowsAbout: ['Accounting', 'Bookkeeping', 'Small business consulting', 'Data automation'],
       sameAs: [LINKEDIN, GITHUB],
       mainEntityOfPage: { '@id': `${WEBSITE}#website` },
     },
@@ -43,7 +43,6 @@ const jsonLd = {
 
 export default function HomePage() {
   return (
-    // ADDED overflow-x-hidden to prevent horizontal scrolling!
     <main className="relative min-h-screen w-full overflow-x-hidden">
 
       <script
@@ -51,7 +50,6 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* 2. Drop it in here! */}
       <BouncingBackground />
       
       {/* Backdrop is fixed in the absolute background layer */}

@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: WEBSITE,
+      lastModified: new Date(),
     },
   ];
-}
+}
