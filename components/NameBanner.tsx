@@ -30,7 +30,7 @@ export default function NameBanner() {
               delay: BASE_DELAY, // Waits 1 second before sliding
               ease: "backOut",
             }}
-            className="m-0 text-[8vw] sm:text-6xl md:text-7xl font-bold text-white text-center whitespace-nowrap tracking-wider"
+            className="m-0 relative -top-[0.22em] leading-none text-[8vw] sm:text-6xl md:text-7xl font-bold text-white text-center whitespace-nowrap tracking-wider"
           >
             ETHAN MCINTYRE
           </motion.h1>
@@ -47,7 +47,7 @@ export default function NameBanner() {
               delay: BASE_DELAY + 0.15,
               ease: "backOut",
             }}
-            className="m-0 text-base sm:text-3xl md:text-4xl font-bold text-white/80 text-center whitespace-nowrap tracking-wider"
+            className="m-0 relative -top-[0.22em] leading-none text-base sm:text-3xl md:text-4xl font-bold text-white/80 text-center whitespace-nowrap tracking-wider"
           >
             BOOKKEEPING &amp; ACCOUNTING
           </motion.p>
@@ -62,7 +62,7 @@ export default function NameBanner() {
               delay: BASE_DELAY + 0.3,
               ease: "backOut",
             }}
-            className="m-0 text-base sm:text-3xl md:text-4xl font-bold text-white/80 text-center whitespace-nowrap tracking-wider"
+            className="m-0 relative -top-[0.22em] leading-none text-base sm:text-3xl md:text-4xl font-bold text-white/80 text-center whitespace-nowrap tracking-wider"
           >
             TECHNOLOGY &amp; OPERATIONS
           </motion.p>
