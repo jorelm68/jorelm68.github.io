@@ -22,7 +22,7 @@ export const CONNECTOR_APPS: ConnectorApp[] = [
     brand: "parline",
     accent: "#1b3563",
     name: "Parline",
-    blurb: "Double-entry bookkeeping",
+    blurb: "Bookkeeping",
     consentUrl: "https://www.parline.app/oauth/consent",
   },
   {
