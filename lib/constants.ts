@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
         name: "Parline",
         url: "https://www.parline.app/",
         image: "/projects/parline.png",
-        description: "Real double-entry books and financial statements for small business owners, keeping business and personal finances apart.",
+        description: "Bookkeeping for small business owners. Separate books for business and personal money, and financial statements a lender will accept.",
     },
     {
         name: "Baker’s Acres",
