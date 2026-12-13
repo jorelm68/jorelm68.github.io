@@ -109,15 +109,15 @@ export const PROJECTS: Project[] = [
     },
     {
         name: "DNEP Detroit",
-        url: "https://dnep-detroit.vercel.app/",
+        url: "https://dnep.org/",
         image: "/projects/dnep.png",
-        description: "A site for the Detroit Neighborhood Entrepreneurs Project, offering free accounting and tech consulting to Detroit small businesses.",
+        description: "The site for the Detroit Neighborhood Entrepreneurs Project: free accounting and tech consulting, student-team classes and events for Detroit small businesses, with free one-hour appointments booked online.",
     },
     {
         name: "Outreach Community Services",
         url: "https://outreach-community-services.jorelm68.workers.dev/",
         image: "/projects/outreach.jpg",
-        description: "A website for a Detroit nonprofit offering door-to-door rides for seniors and people with disabilities, with service pricing and booking.",
+        description: "A website for a Detroit transportation service offering door-to-door rides for seniors and people with disabilities, with posted prices, booking by phone or online a day ahead, and meal delivery coming soon.",
     },
     {
         name: "Strawberry Monster",
@@ -130,7 +130,7 @@ export const PROJECTS: Project[] = [
         name: "NONOZEMPIC",
         url: "https://nonozempic.vercel.app/",
         image: "/projects/nonozempic.png",
-        description: "A private calorie tracker for friends: a daily goal and 7-day chart, quick meal logging with optional AI-assisted calorie estimates, and a Claude connector for logging meals by chat. Prototype.",
+        description: "A private calorie tracker for friends. You tell Claude what you ate, and it logs the meal with a calorie estimate and a picture. The app shows a feed with friends' meals, a monthly calendar of daily totals against your goal, and a page for each day.",
         access: "invite-only",
     },
 ];
