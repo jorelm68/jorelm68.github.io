@@ -44,7 +44,7 @@ export default function ProjectsSection() {
               <div className="relative">
                 <Image
                   src={project.image}
-                  alt={`${project.name} preview`}
+                  alt={project.imageAlt ?? `${project.name} preview`}
                   width={1200}
                   height={630}
                   className="w-full aspect-[1200/630] object-cover border-b border-neutral-100"

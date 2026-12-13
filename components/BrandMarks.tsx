@@ -49,7 +49,7 @@ export function ParlineWordmark() {
 export function NonozempicWordmark() {
   return (
     <span className="text-[1.05rem] font-extrabold leading-none tracking-[0.09em] text-[#14201a]">
-      NONO<span className="text-[#2f7d4f]">ZEMPIC</span>
+      NONOZEMPIC
     </span>
   );
 }

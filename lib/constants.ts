@@ -86,6 +86,7 @@ export type Project = {
     description: string;
     // "invite-only": the landing page is public, but sign-in is limited to invited emails.
     access?: "invite-only";
+    imageAlt?: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -130,7 +131,8 @@ export const PROJECTS: Project[] = [
         name: "NONOZEMPIC",
         url: "https://nonozempic.vercel.app/",
         image: "/projects/nonozempic.png",
-        description: "A private calorie tracker for friends. You tell Claude what you ate, and it logs the meal with a calorie estimate and a picture. The app shows a feed with friends' meals, a monthly calendar of daily totals against your goal, and a page for each day.",
+        description: "A private calorie tracker for friends. Log meals, see daily totals and share with people you trust.",
+        imageAlt: "NONOZEMPIC, a private calorie tracker for friends. A card shows today's calories, a seven-day chart and recent meals.",
         access: "invite-only",
     },
 ];
