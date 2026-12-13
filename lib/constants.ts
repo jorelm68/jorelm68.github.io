@@ -2,9 +2,9 @@ export const NAME = "Ethan McIntyre";
 export const EMAIL = "methan@umich.edu";
 export const LINKEDIN = "https://www.linkedin.com/in/ethan-mcintyre68/";
 export const GITHUB = "https://github.com/jorelm68";
-export const DNEP = "https://detroitsmallbusiness.umich.edu/";
+export const DNEP = "https://dnep.org/";
 export const WEBSITE = "https://jorelm68.github.io/";
-export const DESCRIPTION = "Ethan McIntyre: accounting, bookkeeping, Airtable development and small business consulting with the Detroit Neighborhood Entrepreneurs Project (DNEP).";
+export const DESCRIPTION = "Ethan McIntyre: accounting, bookkeeping, data tools and small business consulting with the Detroit Neighborhood Entrepreneurs Project (DNEP).";
 export const BACKGROUND_IMAGES = [
     '/generic1.jpg',
     '/generic2.jpg',

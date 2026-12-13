@@ -20,7 +20,7 @@ export default function ScrollIndicator() {
 
   return (
     <div 
-      className={`absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 text-sm transition-opacity duration-1000 ease-out ${
+      className={`absolute bottom-10 left-1/2 -translate-x-1/2 text-white/80 text-sm transition-opacity duration-1000 ease-out ${
         hasScrolled 
           ? "opacity-0 pointer-events-none" 
           : "opacity-100 animate-pulse" // animate-pulse is only here now!

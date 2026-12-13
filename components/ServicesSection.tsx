@@ -26,7 +26,7 @@ export default function ServicesSection() {
         </p>
         <p className="text-sm md:text-base text-neutral-800 leading-relaxed">
           Interested? Reach out at{" "}
-          <a href={`mailto:${EMAIL}`} className="text-blue-500 hover:text-blue-700 underline">
+          <a href={`mailto:${EMAIL}`} className="text-blue-700 hover:text-blue-900 underline">
             {EMAIL}
           </a>
           .
